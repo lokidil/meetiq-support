@@ -20,7 +20,7 @@ Open MeetIQ, tap the record button, and grant microphone permission when prompte
 The microphone is used to record meeting audio, and speech recognition converts that audio into a transcript. You can manage these permissions anytime in **Settings → MeetIQ**.
 
 **Is my data private?**
-Transcription runs on-device using Apple's Speech framework. Recordings and notes are stored locally on your device. See our Privacy Policy for full details.
+Transcription uses Apple's Speech framework (on-device where possible). If you use MeetIQ without signing in, your meetings stay on your device. If you sign in, your meetings — including audio, transcripts, and summaries — are securely synced to your account in the cloud. To generate summaries, transcript text is processed by our AI provider. See our [Privacy Policy](privacy.html) for full details.
 
 **How do summaries and action items work?**
 After a recording is transcribed, MeetIQ generates a concise summary, key points, and suggested action items you can track and check off.

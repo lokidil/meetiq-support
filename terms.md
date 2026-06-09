@@ -46,8 +46,7 @@ We may update these Terms from time to time. Continued use of the app after chan
 
 ## 10. Contact us
 
-<!-- replace with the address you actually monitor -->
-If you have questions about these Terms, contact us at support@meetiq.app.
+If you have questions about these Terms, contact us at support.vidhai@gmail.com.
 
 ---
 

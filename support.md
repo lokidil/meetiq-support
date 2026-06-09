@@ -6,7 +6,7 @@ If you need help, we're happy to assist.
 
 ## Contact us
 
-- **Email:** support@meetiq.app <!-- replace with the address you actually monitor -->
+- **Email:** support.vidhai@gmail.com
 - **Response time:** We typically reply within 1–2 business days.
 
 When emailing, please include your device model, iOS version, and a short description of the issue (and steps to reproduce it). It helps us help you faster.

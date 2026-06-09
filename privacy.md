@@ -60,8 +60,7 @@ We may update this Privacy Policy from time to time. Material changes will be re
 
 ## Contact us
 
-<!-- replace with the address you actually monitor -->
-If you have questions about this Privacy Policy, contact us at support@meetiq.app.
+If you have questions about this Privacy Policy, contact us at support.vidhai@gmail.com.
 
 ---
 
